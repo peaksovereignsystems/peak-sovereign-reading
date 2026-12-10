@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "peak-sovereign-systems": {
+      "type": "http",
+      "url": "https://mcp.peaksovereignsystems.com/"
+    }
+  }
+}
