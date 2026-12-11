@@ -13,6 +13,10 @@ This plugin brings the Sovereign Reading into Claude. Claude asks you thirteen s
 
 When Claude scores your Reading, your thirteen answers are sent to the Peak Sovereign Systems server so they can be scored. If you ask for a Sovereign Briefing, Claude passes on only the details you agree to share. The plugin runs no scripts on your computer and reads no files.
 
+## Promotion notice
+
+The Reading is free. Its results include a line that points to Peak Sovereign Systems' own services, a first week of proof and a Sovereign Briefing, which are paid services of the vendor. The same invitation appears when Claude finishes the Reading. These come from Peak Sovereign Systems itself. There are no affiliate links and no third party promotion.
+
 ## Going further
 
 You can start a first week of proof with nothing to pay, or request a Sovereign Briefing, a 30 minute conversation with Adam Sterling, who reviews every request personally.
