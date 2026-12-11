@@ -8,7 +8,7 @@
     "url": "https://github.com/peaksovereignsystems/peak-sovereign-reading",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
@@ -17,7 +17,7 @@
   ],
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/peaksovereignsystems/peak-sovereign-reading/main/.claude-plugin/icon.png",
+      "src": "https://peaksovereignsystems.com/icons/icon-512.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"

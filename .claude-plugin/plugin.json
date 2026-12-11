@@ -1,7 +1,7 @@
 {
   "name": "peak-sovereign-reading",
   "displayName": "Peak Sovereign Systems",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Find out how much of your company still depends on you. Thirteen short questions, one clear score, scored by fixed rules.",
   "author": {
     "name": "Peak Sovereign Systems",
@@ -15,6 +15,5 @@
     "business measurement",
     "exit readiness"
   ],
-  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://peaksovereignsystems.com/privacy/"
 }
