@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.peaksovereignsystems/sovereign-reading",
   "title": "Peak Sovereign Systems",
-  "description": "Thirteen questions and one clear score for how much a company still depends on its founder.",
+  "description": "Peak Sovereign Systems measures founder dependency with thirteen questions and one score.",
   "websiteUrl": "https://peaksovereignsystems.com",
   "repository": {
     "url": "https://github.com/peaksovereignsystems/peak-sovereign-reading",
     "source": "github"
   },
-  "version": "1.0.2",
+  "version": "1.0.3",
   "remotes": [
     {
       "type": "streamable-http",
